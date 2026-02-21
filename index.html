@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>The Reader's Paradise</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+
+    body {
+
+      margin: 0;
+
+      font-family: "Segoe UI", Arial, sans-serif;
+
+      background: linear-gradient(to right, #ffecd2, #fcb69f);
+
+      color: #333;
+
+    }
+
+    header {
+
+      background: linear-gradient(to right, #7b1fa2, #e91e63);
+
+      color: white;
+
+      text-align: center;
+
+      padding: 40px 20px;
+
+    }
+
+    nav {
+
+      background-color: #4a148c;
+
+      padding: 12px;
+
+      text-align: center;
+
+    }
+
+    nav a {
+
+      color: #fff;
+
+      margin: 0 15px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    nav a:hover {
+
+      text-decoration: underline;
+
+    }
+
+    section {
+
+      max-width: 1100px;
+
+      margin: auto;
+
+      padding: 30px 20px;
+
+    }
+
+    h2 {
+
+      color: #6a1b9a;
+
+    }
+
+    .book-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+      gap: 20px;
+
+      margin-top: 20px;
+
+    }
+
+    .book-card {
+
+      background-color: white;
+
+      border-radius: 10px;
+
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+
+      padding: 15px;
+
+      text-align: center;
+
+    }
+
+    .book-card img {
+
+      width: 100%;
+
+      height: 220px;
+
+      object-fit: cover;
+
+      border-radius: 8px;
+
+    }
+
+    .book-card h3 {
+
+      margin: 10px 0 5px;
+
+      color: #d81b60;
+
+    }
+
+    .book-card a {
+
+      display: inline-block;
+
+      margin-top: 8px;
+
+      text-decoration: none;
+
+      color: white;
+
+      background-color: #7b1fa2;
+
+      padding: 6px 12px;
+
+      border-radius: 5px;
+
+      font-size: 14px;
+
+    }
+
+    .book-card a:hover {
+
+      background-color: #4a148c;
+
+    }
+
+    .contact {
+
+      background-color: #fff3e0;
+
+      padding: 20px;
+
+      border-radius: 8px;
+
+    }
+
+    footer {
+
+      background-color: #4a148c;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 15px;
+
+      margin-top: 20px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+
+    <h1>The Reader's Paradise</h1>
+
+    <p>A Colourful World of Books & Knowledge</p>
+
+  </header>
+
+  <!-- Navigation -->
+
+  <nav>
+
+    <a href="#about">About</a>
+
+    <a href="#books">Books</a>
+
+    <a href="#contact">Contact</a>
+
+    <a href="https://www.goodreads.com" target="_blank">Goodreads</a>
+
+  </nav>
+
+  <!-- About Section -->
+
+  <section id="about">
+
+    <h2>About Our Store</h2>
+
+    <p>
+
+      The Reader's Paradise is a friendly place for book lovers.
+
+      We offer a wide collection of fiction, non-fiction, academic,
+
+      and children’s books at affordable prices.
+
+    </p>
+
+  </section>
+
+  <!-- Books Section -->
+
+  <section id="books">
+
+    <h2>Popular Books</h2>
+
+    <div class="book-grid">
+
+      <div class="book-card">
+
+        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f" alt="Fiction Book">
+
+        <h3>Fiction Collection</h3>
+
+        <p>Explore imaginative and inspiring stories.</p>
+
+        <a href="https://www.amazon.in" target="_blank">Buy Now</a>
+
+      </div>
+
+      <div class="book-card">
+
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" alt="Academic Book">
+
+        <h3>Academic Books</h3>
+
+        <p>Textbooks for school and college students.</p>
+
+        <a href="https://www.flipkart.com" target="_blank">View Books</a>
+
+      </div>
+
+      <div class="book-card">
+
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794" alt="Children Books">
+
+        <h3>Children’s Books</h3>
+
+        <p>Colourful books for young readers.</p>
+
+        <a href="https://www.amazon.in" target="_blank">Shop Now</a>
+
+      </div>
+
+      <div class="book-card">
+
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66" alt="Self Help Books">
+
+        <h3>Self-Help</h3>
+
+        <p>Books to motivate and improve life.</p>
+
+        <a href="https://www.goodreads.com" target="_blank">Explore</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+
+  <section id="contact" class="contact">
+
+    <h2>Contact Us</h2>
+
+    <p><strong>Address:</strong> Chennai, Tamil Nadu</p>
+
+    <p><strong>Phone:</strong> +91 98765 43210</p>
+
+    <p><strong>Email:</strong>
+
+      <a href="mailto:thereadersparadise@gmail.com">thereadersparadise@gmail.com</a>
+
+    </p>
+
+    <p>
+
+      <a href="https://www.google.com/maps" target="_blank">
+
+        Find us on Google Maps
+
+      </a>
+
+    </p>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>© 2026 The Reader's Paradise | Read More, Learn More</p>
+
+  </footer>
+
+</body>
+
+</html>
